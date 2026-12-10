@@ -262,16 +262,12 @@ OPTION_LEDGER = [   # (title ID, row, entry)
     ('0100C8E01DD16000', 'pso_async=off', {'class': 'choice', 'what': 'Background pipelines off by default for this game (DM_VK_PSO_ASYNC=0): a pipeline the cache lacks is made on the frame',
      'why': _PSO_ASYNC + ': the whole first level lit green and white; off it stalls up to 3.4 s on the first run instead'}),
 ]
-_AS = "host: guest regions of the Switch's sizes, reserved without commit where the device's address space holds them, so the allocator's reservation needs no cut; where it cannot (the iPhone's guest block), the rewriter's allocator rule for the engine instead of a build's offsets"
 _TSB_CHECK = ("a check, not a fix and no repair: the rewriter's Unity 2018 ThreadedStreamBuffer rule makes the load-acquires for every Unity 2018 module (patch_nso.py unity_tsb_sites), "
               "and the profile's `rule unity_tsb <count>` row only makes a rewrite where it changes fewer loads than the cut rows it listed until 2026-12-07 a [RED] line")
 _NIER = {'class': 'enhance', 'why': '60 fps and its dynamic-resolution floor: the console runs it at 30'}
 PATCH_LEDGER = [   # (title ID, the BINDING entry's 'what', entry {'class', 'why'[, 'retire': a repair's only]})
     ('0100152000022000', 'extra cups: cup table, track maps, names, pictures, pass check, cup select page 2, track records',
      {'class': 'enhance', 'why': "a mod's content (extra cups and tracks), not a repair, although its purpose says runtime; it is to move to a mod library (P5)"}),
-    ('01001E9023920000', 'SORA allocator reservation multiplier for the Android alias region',
-     {'class': 'repair', 'why': "the game's 11.27 GiB SORA reservation does not fit the Android alias region",
-      'retire': _AS}),
     ('010029B0118E8000', 'frame limiter spin: its branch back cut', {'class': 'enhance', 'why': "the engine's 30 fps spin cut so the host's pacing and its 60 fps frame time hold"}),
     ('01002B00111A2000', '60 fps frame step: the KIDS frame task and frame-rate block', {'class': 'enhance', 'why': '60 fps: the console runs it at 30'}),
     ('0100346017304000', 'KTGL frame limiter threshold: 0 at one vsync a frame', {'class': 'enhance', 'why': 'the frame limiter let through at one vsync a frame: a higher frame rate than the console'}),
