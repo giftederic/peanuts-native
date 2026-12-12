@@ -4,7 +4,9 @@ Update 1.1.0 (`v196608`) over the base game, Nintendo SDK 5.5.0, Unity 2017.4.8f
 
 ## Status
 
-**Provisional.** The first Phoenix Wright case reached its opening after starting a new game. The runtime reported about 60 game frames per second. A transient visual glitch was seen on the first-run update notice.
+**Provisional.** The first Phoenix Wright case reached its opening after starting a new game. The runtime reported about 60 game frames per second. A transient visual glitch was seen on the first-run update notice with the earlier development APK. The notice rendered legibly in the current-dev Turnip run.
+
+The current-dev test APK at `3ae9f5714df6` and a freshly built Windows pack reached interactive dialogue in the first case from an empty test save on Mesa Turnip v27.0.0-20261211 (git-8a34e9a029). Late runtime samples were 59.8–60.0 game FPS (16.7 ms). The Android boot route targets 1,200 frames by 30 seconds, based on the initial no-input portion of that run. Game process PSS sampled in dialogue was about 1511 MiB.
 
 ## Tested on
 
@@ -24,5 +26,4 @@ The current PC full split found 21,768 unique shader stages. The full run took 1
 
 ## Open
 
-- Repeat the Android run with an APK built from this branch, and test Turnip.
-- Verify later gameplay and add a recorded smoke route.
+- Later gameplay, the current-dev Qualcomm driver run, and replay through the automated device harness remain open. The test used the existing baseline 0 renderer defaults.
