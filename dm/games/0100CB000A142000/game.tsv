@@ -18,7 +18,7 @@ shader_versions	v196608
 # subsdk0 is NintendoSDK_movie.
 modules	main subsdk0 sdk
 romfs_marker	Data/StreamingAssets/GS1/moviescriptable/film01_confront.unity3d
-zip_store	.assets:.dat:.mp4:.unity3d:.metallib
+zip_store	.assets:.dat:.mp4:.unity3d
 
 # ---- Memory ----
 # The NPDM declares zero system resource. The 3.14 GiB boot heap fits in the 3.25 GiB heap region.
