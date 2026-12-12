@@ -22,8 +22,9 @@ The Android host initially failed at the boot heap allocation. The rewritten mod
 
 The nxnative macOS profile can patch the engine to 60 FPS. This Android profile leaves that patch out.
 
+The current PC full split found 9,717 unique shader stages. The full run took 16.72 s and the Fast Prepare targeted run took 20.16 s on Windows. Their shader map, facts, shader pairs and PSO pairs matched byte for byte. The timings were taken with other builds running and do not establish a speedup.
+
 ## Open
 
 - Repeat the Android run with an APK built from this branch, and test the system GPU driver.
 - Verify later gameplay and add a recorded smoke route.
-- Add the Fast Prepare shader file list and compare full and targeted split outputs.
