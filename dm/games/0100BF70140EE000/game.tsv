@@ -1,3 +1,4 @@
+baseline	2
 title_id	0100BF70140EE000
 program_id	0100BF70140EE000
 name	Danganronpa: Trigger Happy Havoc Anniversary Edition (Asian release)
@@ -12,9 +13,6 @@ mem_reserve	0x140000000
 # guess: the layout used for the RP6 startup check; independent heap measurements are pending.
 mem_alias	0x118000000
 # guess: the layout used for the RP6 startup check; independent heap measurements are pending.
-mem_stack	0x10000000
-# guess: the layout used for the RP6 startup check; independent heap measurements are pending.
-app_pool	0xCD500000
 address_space	39
 # guess: the layout used for the RP6 startup check; independent heap measurements are pending.
 sys_resource	0x1000000
