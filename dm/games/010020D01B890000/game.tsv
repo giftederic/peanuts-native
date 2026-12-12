@@ -18,7 +18,7 @@ shader_versions	v65536
 # subsdk0 is NintendoSDK_movie.
 modules	main subsdk0 sdk
 romfs_marker	re_chunk_000.pak
-zip_store	.pak:.metallib
+zip_store	.pak
 
 # ---- Memory ----
 # The 3.14 GiB heap request fits the 3.25 GiB heap region.
