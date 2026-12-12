@@ -6,6 +6,8 @@ Update 1.0.1 (`v65536`) over the base game, Nintendo SDK 15.3.2, RE Engine on NV
 
 **Provisional.** The game reached the Chinese menus and the opening of the first Apollo Justice case at about 30 game frames per second. The tested Android profile keeps the original Switch frame pacing.
 
+The current-dev test APK at `b8b19844afb8` and a freshly built Windows pack reached interactive dialogue in the first case from an empty test save on Mesa Turnip v27.0.0-20261211 (git-8a34e9a029). Late runtime samples were 29.5–30.4 game FPS (33.3–33.9 ms). The Android boot route targets 600 frames by 30 seconds, based on the initial no-input portion of that run. Game process PSS sampled in dialogue was about 2230 MiB.
+
 ## Tested on
 
 - Retroid Pocket 6, Snapdragon 8 Gen 2 (Adreno 740).
@@ -26,5 +28,6 @@ The current PC full split found 9,717 unique shader stages. The full run took 16
 
 ## Open
 
-- Repeat the Android run with an APK built from this branch, and test the system GPU driver.
-- Verify later gameplay and add a recorded smoke route.
+- Vulkan compilation accepted 9,687 of 9,717 shaders. It rejected 30 vertex shaders with an SPIR-V OpLoad pointer/result-type mismatch. No corresponding shader-library miss was seen during the opening, and the scenes affected by the omissions remain unverified.
+
+- Later gameplay, the current-dev Qualcomm driver run, and replay through the automated device harness remain open. The test used the existing baseline 0 renderer defaults.
