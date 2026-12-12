@@ -1,0 +1,9 @@
+PASS same word stored to one aligned field
+PASS phi combines matching direct and shared sources
+PASS two different handles stored in one field
+PASS phi combines different handles
+PASS an unknown store may alias the field
+PASS a partial-width store may alias the field
+PASS mixed record strides may alias the field
+PASS integer wrap may invalidate the field proof
+PASS a shader subroutine may write the field

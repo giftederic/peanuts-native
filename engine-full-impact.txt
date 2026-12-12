@@ -1,0 +1,6 @@
+4c587d2ed1d5f5b0 compute newly translated: - -> bbc66af6c78c6eac
+compute newly translated 1
+compute same 1967
+geometry same 63
+pixel same 50756
+vertex same 10114
