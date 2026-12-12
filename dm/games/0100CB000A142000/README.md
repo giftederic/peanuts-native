@@ -18,10 +18,11 @@ See [game.tsv](game.tsv) for the module build IDs. The device logged main build 
 
 ## Graphics and memory
 
-The development PC split used a local Unity 2017.4.8f1 stripped-type-tree layout. The profile contains the resulting shader metadata. Reproducing the split with unmodified upstream tools is still open.
+The initial development split used a local layout for stripped Unity 2017.4.8f1 assets. The current upstream reader reproduces all four shader tables without that local layout.
+
+The current PC full split found 21,768 unique shader stages. The full run took 10.05 s and the Fast Prepare targeted run took 5.35 s on Windows. Their shader map, facts, shader pairs and PSO pairs matched byte for byte. The timings were taken with other builds running and do not establish a speedup.
 
 ## Open
 
 - Repeat the Android run with an APK built from this branch, and test Turnip.
 - Verify later gameplay and add a recorded smoke route.
-- Add the Fast Prepare shader file list and compare full and targeted split outputs.
