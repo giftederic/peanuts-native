@@ -5,6 +5,7 @@ title_id	0100CB000A142000
 program_id	0100CB000A142000
 
 # ---- App ----
+baseline	3
 name	Phoenix Wright: Ace Attorney Trilogy
 ipa	PhoenixWrightAceAttorneyTrilogy.ipa
 app_category	public.app-category.adventure-games
@@ -21,6 +22,8 @@ romfs_marker	Data/StreamingAssets/GS1/moviescriptable/film01_confront.unity3d
 zip_store	.assets:.dat:.mp4:.unity3d
 
 # ---- Memory ----
+# The update NPDM declares a 39-bit address space.
+address_space	39
 # The NPDM declares zero system resource. The 3.14 GiB boot heap fits in the 3.25 GiB heap region.
 mem_reserve	0x100000000
 mem_alias	0x10000000
