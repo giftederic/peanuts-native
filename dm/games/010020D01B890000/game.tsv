@@ -5,6 +5,7 @@ title_id	010020D01B890000
 program_id	010020D01B890000
 
 # ---- App ----
+baseline	3
 name	Apollo Justice: Ace Attorney Trilogy
 ipa	ApolloJusticeAceAttorneyTrilogy.ipa
 app_category	public.app-category.games
@@ -21,6 +22,8 @@ romfs_marker	re_chunk_000.pak
 zip_store	.pak
 
 # ---- Memory ----
+# The update NPDM declares a 39-bit address space.
+address_space	39
 # The 3.14 GiB heap request fits the 3.25 GiB heap region.
 mem_reserve	0x100000000
 mem_alias	0x10000000
